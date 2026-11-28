@@ -15,21 +15,13 @@
 
 选中照片后，点“**进入照片视角**”，模型就会移到拍摄位置。可以并排对照照片与模型，也可以开启半透明叠加，观察照片里的建筑、树木和走廊对应到地图的哪里。点“**沉浸看照片**”后，界面收起，照片沿远近层次展开。
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/images/readme-photo-viewpoint.webp" alt="照片视角网页实拍。左侧是从拍摄位置看到的模型，右侧是同一角度的校园照片。" width="100%">
-      <br><sub><strong>拍摄视角</strong> · 照片和模型同屏对照</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/readme-immersive.webp">
-        <img src="docs/images/readme-immersive-transition.gif" alt="实录从未名湖的模型视角进入雪景照片，再回到地图的完整沉浸转场。" width="100%">
-      </picture>
-      <br><sub><strong>沉浸转场实录</strong> · 从地图进入照片，再回到地图</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/readme-immersive.webp">
+    <img src="docs/images/readme-immersive-transition.webp" alt="实录从三维校园地图点进未名湖雪景照片，进入沉浸浏览再回到地图的完整流程。" width="100%">
+  </picture>
+  <br><sub>从地图点进照片，进入沉浸浏览再回到地图</sub>
+</p>
 
 [在地图上打开这张未名湖雪景](https://drivinggodj.github.io/nsfz-campus-gallery/#photo=6deb58ad-debc-4321-bdfb-d21c2d83fb97)
 

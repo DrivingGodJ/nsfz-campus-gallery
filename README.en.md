@@ -15,21 +15,13 @@ A photo archive of the Chahar Road campus of Nanjing Normal University Affiliate
 
 Select a photo and open its viewpoint to move the model’s camera to the capture position. Compare the photo and model side by side, or turn on the translucent overlay to see where buildings, trees and corridors line up. In immersive view, the interface recedes and the photo unfolds in layers of depth.
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="docs/images/readme-photo-viewpoint.webp" alt="Screenshot of the photographer’s viewpoint. The 3D campus model on the left shows the same angle as the photo on the right." width="100%">
-      <br><sub><strong>Photographer’s viewpoint</strong> · Compare the photo with the model</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/readme-immersive.webp">
-        <img src="docs/images/readme-immersive-transition.gif" alt="Live recording of the transition from the 3D view of Weiming Lake to the snowy photograph and back to the map." width="100%">
-      </picture>
-      <br><sub><strong>Immersive transition</strong> · From the map into the photo and back</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/readme-immersive.webp">
+    <img src="docs/images/readme-immersive-transition.webp" alt="Live recording of selecting the snowy Weiming Lake photo from the 3D campus map, stepping into immersive view, and returning to the map." width="100%">
+  </picture>
+  <br><sub>From the map into a photo, into immersive view, and back</sub>
+</p>
 
 [Open this snowy view of Weiming Lake on the map](https://drivinggodj.github.io/nsfz-campus-gallery/#photo=6deb58ad-debc-4321-bdfb-d21c2d83fb97)
 
