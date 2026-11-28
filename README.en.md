@@ -1,46 +1,53 @@
 [简体中文](README.md) | **English**
 
-# NSFZ Campus Gallery
+# ![NSFZ Campus Gallery](docs/images/campus-banner.en.svg)
 
-Photos preserve moments; the map preserves their places. Put images of Nanjing Normal University Affiliated High School's Chahar Road campus back where they were taken, and revisit its buildings, lake and corridors.
+A photo archive of the Chahar Road campus of Nanjing Normal University Affiliated High School. Each photo sits where it was taken. Pick a spot among the buildings, lakeside paths and corridors to see the campus from the photographer’s viewpoint.
 
-[Explore the campus](https://drivinggodj.github.io/nsfz-campus-gallery/)
+**[Explore the campus](https://drivinggodj.github.io/nsfz-campus-gallery/)** · [Submit photos](https://drivinggodj.github.io/nsfz-campus-gallery/submit.html)
 
-![Campus overview with photos placed around buildings and public spaces beside the catalogue](docs/images/campus-overview.webp)
+<p align="center">
+  <a href="https://drivinggodj.github.io/nsfz-campus-gallery/"><img src="docs/images/readme-campus-overview.webp" alt="Screenshot of the campus gallery with the photo catalogue on the left and photo markers on the 3D campus map on the right." width="100%"></a>
+  <br><sub>The 3D campus map and photo catalogue</sub>
+</p>
 
-## Step into the place behind a photo
+## Step from the map into a photo
 
-Browse the catalogue or select buildings and photo clusters on the map. Find images by location, floor, season and time of day: light on a staircase, autumn by the lake or a familiar classroom from another year.
+Select a photo and open its viewpoint to move the model’s camera to the capture position. Compare the photo and model side by side, or turn on the translucent overlay to see where buildings, trees and corridors line up. In immersive view, the interface recedes and the photo unfolds in layers of depth.
 
-Enter the photographer's viewpoint and overlay the image on the model to see how trees, walls and corridors line up.
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/readme-photo-viewpoint.webp" alt="Screenshot of the photographer’s viewpoint. The 3D campus model on the left shows the same angle as the photo on the right." width="100%">
+      <br><sub><strong>Photographer’s viewpoint</strong> · Compare the photo with the model</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/readme-immersive.webp">
+        <img src="docs/images/readme-immersive-transition.gif" alt="Live recording of the transition from the 3D view of Weiming Lake to the snowy photograph and back to the map." width="100%">
+      </picture>
+      <br><sub><strong>Immersive transition</strong> · From the map into the photo and back</sub>
+    </td>
+  </tr>
+</table>
 
-![Photo and model compared from the photographer's viewpoint](docs/images/photo-comparison.webp)
+[Open this snowy view of Weiming Lake on the map](https://drivinggodj.github.io/nsfz-campus-gallery/#photo=6deb58ad-debc-4321-bdfb-d21c2d83fb97)
 
-## Watch the campus become a photograph
+## Find familiar places and moments
 
-Open immersive viewing and the interface recedes, the model fades away and the photograph unfolds through layers of depth. Return to the map when you finish. Both landscape and portrait photographs remain fully visible.
+- **By place** · Switch between aerial, ground and underground views. Select a building to explore its photos by floor, from classrooms to stairwells and corridors.
+- **By time** · Filter by season and time of day. Selecting a photo updates the map’s season and lighting while the photo keeps its original colors.
+- **On your phone** · Switch between the map and catalogue from the bottom bar. Browse, like and share photo links on both desktop and mobile.
 
-![Immersive transition from a staircase model into its photograph and back](docs/images/immersive-landscape.gif)
+## Add a campus memory
 
-## Rediscover the same campus across seasons
-
-Spring, summer, autumn and winter, from morning to night, provide different ways into the archive. Selecting a photo changes the sky and lighting to its capture time while preserving the photograph's own colors.
-
-![Autumn morning campus appearance and photo filters](docs/images/season-view.webp)
-
-## Add your own campus moment
-
-Browse, like and share photo links without registering. To contribute a memory, select photos in a batch, annotate their positions and camera directions, then generate a package to submit by email.
-
-[Open the website](https://drivinggodj.github.io/nsfz-campus-gallery/) · [Submit photos](https://drivinggodj.github.io/nsfz-campus-gallery/submit.html)
-
-## Explore further
+Students, teachers and alumni can submit photos. Select the images, mark each capture position and camera direction, then attach the generated ZIP to an email. Submit photos you took or have permission to share. Submissions are reviewed before publication.
 
 | Topic | Documentation |
 | --- | --- |
 | Map controls, downloads and submission rules | [User guide](docs/GUIDE.en.md) |
-| Complete browsing experience | [Feature reference (Chinese)](docs/readme-reference.zh-CN.md) |
-| Local development, review and publishing | [Maintenance (Chinese)](docs/MAINTENANCE.md) |
-| Location or model corrections | [Issues](https://github.com/DrivingGodJ/nsfz-campus-gallery/issues) |
+| Browsing and viewpoint details | [Feature reference (Chinese)](docs/readme-reference.zh-CN.md) |
+| Local development, review and publishing | [Maintenance (Chinese)](docs/MAINTENANCE.md) · [NAS storage (Chinese)](docs/nas-storage.md) |
+| Location or model corrections | [Report an issue](https://github.com/DrivingGodJ/nsfz-campus-gallery/issues) |
 
-Photos belong to their rights holders; downloading does not grant republication rights. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under ODbL. See [project and rights details](docs/GUIDE.en.md#license-and-credits).
+Photos belong to their respective rights holders. Get permission before republishing. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), licensed under ODbL. See [license and credits](docs/GUIDE.en.md#license-and-credits).

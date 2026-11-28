@@ -1,46 +1,53 @@
 **简体中文** | [English](README.en.md)
 
-# 附中影像
+# ![附中影像](docs/images/campus-banner.zh-CN.svg)
 
-照片留住片刻，地图记住位置。把南师附中察哈尔路校区的照片放回拍摄地点，沿着熟悉的建筑、湖泊与走廊，重新走进校园。
+南师附中察哈尔路校区的校园照片档案。照片标在实际拍摄的位置，点一下地图，就能从建筑、湖边和走廊回到拍摄者的视角。
 
-[走进校园](https://drivinggodj.github.io/nsfz-campus-gallery/)
+**[走进校园](https://drivinggodj.github.io/nsfz-campus-gallery/)** · [投稿照片](https://drivinggodj.github.io/nsfz-campus-gallery/submit.html)
 
-![校园全景：照片沿着建筑和公共空间分布，目录与地图同屏浏览](docs/images/campus-overview.webp)
+<p align="center">
+  <a href="https://drivinggodj.github.io/nsfz-campus-gallery/"><img src="docs/images/readme-campus-overview.webp" alt="附中影像网页实拍。左侧是照片目录，右侧是带照片点位的三维校园全景。" width="100%"></a>
+  <br><sub>三维校园全景与照片目录</sub>
+</p>
 
-## 从一张照片，走进它发生的地方
+## 从地图走进照片
 
-在目录里翻看照片，也可以直接点地图上的建筑与照片集合。照片不只按时间排列，还能按地点、楼层、季节和时段寻找：一段楼梯上的光、湖边的秋天，或某年熟悉的教室。
+选中照片后，点“**进入照片视角**”，模型就会移到拍摄位置。可以并排对照照片与模型，也可以开启半透明叠加，观察照片里的建筑、树木和走廊对应到地图的哪里。点“**沉浸看照片**”后，界面收起，照片沿远近层次展开。
 
-选中照片后进入拍摄者的视角，用半透明叠加对照模型与画面，看清树木、墙面和走廊之间的关系。
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/images/readme-photo-viewpoint.webp" alt="照片视角网页实拍。左侧是从拍摄位置看到的模型，右侧是同一角度的校园照片。" width="100%">
+      <br><sub><strong>拍摄视角</strong> · 照片和模型同屏对照</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/readme-immersive.webp">
+        <img src="docs/images/readme-immersive-transition.gif" alt="实录从未名湖的模型视角进入雪景照片，再回到地图的完整沉浸转场。" width="100%">
+      </picture>
+      <br><sub><strong>沉浸转场实录</strong> · 从地图进入照片，再回到地图</sub>
+    </td>
+  </tr>
+</table>
 
-![照片与校园模型同屏对照，回到拍摄者的观察位置](docs/images/photo-comparison.webp)
+[在地图上打开这张未名湖雪景](https://drivinggodj.github.io/nsfz-campus-gallery/#photo=6deb58ad-debc-4321-bdfb-d21c2d83fb97)
 
-## 让校园慢慢变回照片里的样子
+## 找到熟悉的校园
 
-点击“沉浸看照片”，界面收起，模型退去，照片沿远近层次展开；退出时再回到地图。横幅与竖幅照片都能完整查看。
-
-![沉浸浏览动图：从楼梯模型进入照片，再平滑返回地图](docs/images/immersive-landscape.gif)
-
-## 看见不同季节的同一个校园
-
-春夏秋冬、清晨白天、傍晚夜间，都能成为重新寻找照片的线索。选中照片时，天空与光线随拍摄时段变化；照片保留自己的色彩。
-
-![秋季清晨的校园外观与照片筛选](docs/images/season-view.webp)
+- **按空间找** · 在航拍、地面和地下视图之间切换。点击建筑展开照片，按楼层查看教室、楼梯与走廊。
+- **按时间找** · 用季节和拍摄时段筛选。选中照片时，地图会切换到相应季节和时段的光线，照片保留原有色彩。
+- **在手机上逛** · 从底部切换“地图 / 照片”。在电脑和手机上都可以直接浏览、点赞、分享照片链接。
 
 ## 留下你的校园片刻
 
-无需注册即可浏览、点赞和分享照片链接。想补充一段自己的校园记忆，可以批量选择照片、标记位置与镜头方向，生成投稿包后通过邮件提交。
-
-[打开网站](https://drivinggodj.github.io/nsfz-campus-gallery/) · [投稿照片](https://drivinggodj.github.io/nsfz-campus-gallery/submit.html)
-
-## 进一步了解
+同学、老师和校友都可以投稿。选择照片，逐张标记拍摄位置和镜头方向，生成 ZIP 后作为邮件附件发出。请提交本人拍摄或获授权的照片。投稿经审核后公开。
 
 | 想了解什么 | 去哪里看 |
 | --- | --- |
-| 地图操作、下载与投稿规则 | [使用指南](docs/GUIDE.zh-CN.md) |
-| 完整浏览体验 | [功能参考](docs/readme-reference.zh-CN.md) |
-| 本地开发、照片审核与发布 | [维护文档](docs/MAINTENANCE.md) |
-| 位置或模型问题 | [Issues](https://github.com/DrivingGodJ/nsfz-campus-gallery/issues) |
+| 地图操作、照片下载与投稿准则 | [使用指南](docs/GUIDE.zh-CN.md) |
+| 浏览细节与拍摄视角 | [功能参考](docs/readme-reference.zh-CN.md) |
+| 本地开发、照片审核与发布 | [维护文档](docs/MAINTENANCE.md) · [NAS 主存储](docs/nas-storage.md) |
+| 位置或模型有误 | [提交反馈](https://github.com/DrivingGodJ/nsfz-campus-gallery/issues) |
 
-照片版权属于各自权利人，下载不代表获得转载许可。地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，遵循 ODbL；[项目与权利说明](docs/GUIDE.zh-CN.md#许可与致谢)。
+照片版权归各自权利人，转载需取得许可。地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，遵循 ODbL。详见[许可与致谢](docs/GUIDE.zh-CN.md#许可与致谢)。
