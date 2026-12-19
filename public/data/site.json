@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1025,
+  "revision": 1031,
   "photos": [
     {
       "id": "8cf1e176-fe09-4c3b-9e04-a84286f36f4e",
@@ -2156,8 +2156,8 @@
       "floor": 3,
       "captureType": "ground",
       "position": {
-        "x": 102.681949647917,
-        "z": 62.20838085815314
+        "x": 102.19007909030725,
+        "z": 62.2981770415725
       },
       "placed": true,
       "heading": 169.6539827661278,
@@ -2764,12 +2764,12 @@
         "depth": "media/5d9c9500-f866-4cd3-8440-58c7eaa6b6a4/depth.webp"
       },
       "depthUpdatedAt": "faafa130-d963-47e2-b126-3400b4eaee70",
+      "view": {
+        "focalLength35Mm": 31.3
+      },
       "altitude": {
         "meters": 35,
         "reference": "takeoff"
-      },
-      "view": {
-        "focalLength35Mm": 31.3
       }
     },
     {
@@ -3784,8 +3784,8 @@
         "z": 31.4
       },
       "placed": true,
-      "heading": 317.0335653124997,
-      "pitch": -1.4997751882377133,
+      "heading": 318.4524303866042,
+      "pitch": -0.7824324444965259,
       "width": 7008,
       "height": 3942,
       "downloadBytes": 4949277,
@@ -6281,8 +6281,8 @@
         "z": -110.06175024015275
       },
       "placed": true,
-      "heading": 315.84057934542966,
-      "pitch": 2.560539171895694,
+      "heading": 315.62712365698576,
+      "pitch": 2.5374012270414665,
       "width": 4672,
       "height": 7008,
       "downloadBytes": 4915388,
@@ -8094,8 +8094,8 @@
         "z": 27.18957587892174
       },
       "placed": true,
-      "heading": 171.6060640563593,
-      "pitch": 5.757908247171263,
+      "heading": 170.11309658826258,
+      "pitch": 5.516398803802737,
       "width": 6930,
       "height": 4620,
       "downloadBytes": 4860001,
@@ -8809,8 +8809,8 @@
         "z": -23.06180847508802
       },
       "placed": true,
-      "heading": 328.38723843799767,
-      "pitch": 1.0269495721344095,
+      "heading": 328.32950417037625,
+      "pitch": 1.2008831885134081,
       "width": 4672,
       "height": 7008,
       "downloadBytes": 4839984,
@@ -13899,12 +13899,12 @@
       "uploadedAt": "2026-10-09T08:39:40.317Z",
       "captureType": "ground",
       "position": {
-        "x": -22.68100332470776,
-        "z": 40.86744470314875
+        "x": -17.93585882842145,
+        "z": 41.0424619678821
       },
       "placed": true,
-      "heading": 8.353969137294598,
-      "pitch": 3.821237542632985,
+      "heading": 355.4525527644107,
+      "pitch": 5.072207575560518,
       "width": 4640,
       "height": 6960,
       "downloadBytes": 4807653,
@@ -14514,6 +14514,257 @@
       "altitude": {
         "meters": 150,
         "reference": "takeoff"
+      }
+    },
+    {
+      "id": "0c439d7f-6517-4b5c-b098-262828b1367e",
+      "title": "dji_mimo_20261215_155320_0176_1797645672983_phot",
+      "description": "",
+      "capturedAt": "2026-12-15T15:53:20",
+      "metadata": {
+        "recordedAt": "2026-12-15T15:53:20",
+        "cameraMake": "DJI",
+        "cameraModel": "AC003",
+        "focalLengthMm": 3.33,
+        "focalLength35Mm": 12,
+        "aperture": 2.8,
+        "exposureSeconds": 0.02,
+        "iso": 190,
+        "aerial": {
+          "latitude": 0,
+          "longitude": 0,
+          "relativeAltitude": 0,
+          "absoluteAltitude": 0
+        }
+      },
+      "floor": 6,
+      "author": "",
+      "copyright": "",
+      "uploadedAt": "2026-12-19T14:17:10.123Z",
+      "captureType": "ground",
+      "position": {
+        "x": 65.54056150377218,
+        "z": 56.15928104892921
+      },
+      "placed": true,
+      "heading": 356.3876899432305,
+      "pitch": -32.497199942008926,
+      "width": 4000,
+      "height": 2256,
+      "downloadBytes": 3224387,
+      "files": {
+        "thumbnail": "media/0c439d7f-6517-4b5c-b098-262828b1367e/thumbnail.webp",
+        "preview": "media/0c439d7f-6517-4b5c-b098-262828b1367e/preview.webp",
+        "display": "media/0c439d7f-6517-4b5c-b098-262828b1367e/display.webp",
+        "download": "media/0c439d7f-6517-4b5c-b098-262828b1367e/download.jpg",
+        "depth": "media/0c439d7f-6517-4b5c-b098-262828b1367e/depth.webp"
+      },
+      "depthUpdatedAt": "ad251777-73ac-46bc-9ae9-e25a10162513",
+      "locationId": "way/855459420",
+      "buildingId": "way/855459420",
+      "view": {
+        "focalLength35Mm": 14
+      }
+    },
+    {
+      "id": "11dc076f-b82b-41e9-b830-7dc8ed1370ed",
+      "title": "dji_mimo_20261215_154424_0162_1797645683972_phot",
+      "description": "",
+      "capturedAt": "2026-12-15T15:44:24",
+      "metadata": {
+        "recordedAt": "2026-12-15T15:44:24",
+        "cameraMake": "DJI",
+        "cameraModel": "AC003",
+        "focalLengthMm": 3.33,
+        "focalLength35Mm": 12,
+        "aperture": 2.8,
+        "exposureSeconds": 0.011111111111111112,
+        "iso": 200,
+        "aerial": {
+          "latitude": 0,
+          "longitude": 0,
+          "relativeAltitude": 0,
+          "absoluteAltitude": 0
+        }
+      },
+      "floor": 0,
+      "author": "",
+      "copyright": "",
+      "uploadedAt": "2026-12-19T14:16:49.250Z",
+      "captureType": "ground",
+      "position": {
+        "x": 61.48591416867015,
+        "z": 49.83213185250898
+      },
+      "placed": true,
+      "heading": 213.55541822869554,
+      "pitch": 11.531507978956899,
+      "width": 4000,
+      "height": 2256,
+      "downloadBytes": 3548765,
+      "files": {
+        "thumbnail": "media/11dc076f-b82b-41e9-b830-7dc8ed1370ed/thumbnail.webp",
+        "preview": "media/11dc076f-b82b-41e9-b830-7dc8ed1370ed/preview.webp",
+        "display": "media/11dc076f-b82b-41e9-b830-7dc8ed1370ed/display.webp",
+        "download": "media/11dc076f-b82b-41e9-b830-7dc8ed1370ed/download.jpg",
+        "depth": "media/11dc076f-b82b-41e9-b830-7dc8ed1370ed/depth.webp"
+      },
+      "depthUpdatedAt": "46c83f9f-5920-4e43-8faa-662ff014ff0c",
+      "locationId": "",
+      "buildingId": "",
+      "view": {
+        "focalLength35Mm": 14.2
+      }
+    },
+    {
+      "id": "232f1227-8239-4995-9c22-e6704aec93c4",
+      "title": "dji_mimo_20261215_154700_0166_1797645680780_phot",
+      "description": "",
+      "capturedAt": "2026-12-15T15:47:00",
+      "metadata": {
+        "recordedAt": "2026-12-15T15:47:00",
+        "cameraMake": "DJI",
+        "cameraModel": "AC003",
+        "focalLengthMm": 3.33,
+        "focalLength35Mm": 12,
+        "aperture": 2.8,
+        "exposureSeconds": 0.008333333333333333,
+        "iso": 160,
+        "aerial": {
+          "latitude": 0,
+          "longitude": 0,
+          "relativeAltitude": 0,
+          "absoluteAltitude": 0
+        }
+      },
+      "floor": 0,
+      "author": "",
+      "copyright": "",
+      "uploadedAt": "2026-12-19T14:16:56.174Z",
+      "captureType": "ground",
+      "position": {
+        "x": 19.809766567684022,
+        "z": 117.83591514131108
+      },
+      "placed": true,
+      "heading": 249.11190883438962,
+      "pitch": 22.30215980191728,
+      "width": 4000,
+      "height": 2256,
+      "downloadBytes": 3033344,
+      "files": {
+        "thumbnail": "media/232f1227-8239-4995-9c22-e6704aec93c4/thumbnail.webp",
+        "preview": "media/232f1227-8239-4995-9c22-e6704aec93c4/preview.webp",
+        "display": "media/232f1227-8239-4995-9c22-e6704aec93c4/display.webp",
+        "download": "media/232f1227-8239-4995-9c22-e6704aec93c4/download.jpg",
+        "depth": "media/232f1227-8239-4995-9c22-e6704aec93c4/depth.webp"
+      },
+      "depthUpdatedAt": "8e5ff329-82ed-4c80-8085-07000d148502",
+      "locationId": "",
+      "buildingId": "",
+      "view": {
+        "focalLength35Mm": 14
+      }
+    },
+    {
+      "id": "8c99194b-07cd-437d-b9be-1beda6069390",
+      "title": "dji_mimo_20261215_155220_0171_1797645676569_phot",
+      "description": "",
+      "capturedAt": "2026-12-15T15:52:19",
+      "metadata": {
+        "recordedAt": "2026-12-15T15:52:19",
+        "cameraMake": "DJI",
+        "cameraModel": "AC003",
+        "focalLengthMm": 3.33,
+        "focalLength35Mm": 12,
+        "aperture": 2.8,
+        "exposureSeconds": 0.005555555555555556,
+        "iso": 110,
+        "aerial": {
+          "latitude": 0,
+          "longitude": 0,
+          "relativeAltitude": 0,
+          "absoluteAltitude": 0
+        }
+      },
+      "floor": 6,
+      "author": "",
+      "copyright": "",
+      "uploadedAt": "2026-12-19T14:16:59.273Z",
+      "captureType": "ground",
+      "position": {
+        "x": 66.01232790304165,
+        "z": 68.20502029017183
+      },
+      "placed": true,
+      "heading": 211.5547549993886,
+      "pitch": 4.509992315498827,
+      "width": 4000,
+      "height": 2256,
+      "downloadBytes": 1107370,
+      "files": {
+        "thumbnail": "media/8c99194b-07cd-437d-b9be-1beda6069390/thumbnail.webp",
+        "preview": "media/8c99194b-07cd-437d-b9be-1beda6069390/preview.webp",
+        "display": "media/8c99194b-07cd-437d-b9be-1beda6069390/display.webp",
+        "download": "media/8c99194b-07cd-437d-b9be-1beda6069390/download.jpg",
+        "depth": "media/8c99194b-07cd-437d-b9be-1beda6069390/depth.webp"
+      },
+      "depthUpdatedAt": "7ab88ad7-624d-4d1e-979b-48a5ddee9a81",
+      "locationId": "way/855459420",
+      "buildingId": "way/855459420",
+      "view": {
+        "focalLength35Mm": 28
+      },
+      "cameraHeight": 1.9000000000000057
+    },
+    {
+      "id": "75e12796-b2a9-4b56-905b-13441c6c883e",
+      "title": "dji_mimo_20261215_155310_0174_1797645674219_phot",
+      "description": "",
+      "capturedAt": "2026-12-15T15:53:10",
+      "metadata": {
+        "recordedAt": "2026-12-15T15:53:10",
+        "cameraMake": "DJI",
+        "cameraModel": "AC003",
+        "focalLengthMm": 3.33,
+        "focalLength35Mm": 12,
+        "aperture": 2.8,
+        "exposureSeconds": 0.00625,
+        "iso": 150,
+        "aerial": {
+          "latitude": 0,
+          "longitude": 0,
+          "relativeAltitude": 0,
+          "absoluteAltitude": 0
+        }
+      },
+      "floor": 6,
+      "author": "",
+      "copyright": "",
+      "uploadedAt": "2026-12-19T14:17:03.120Z",
+      "captureType": "ground",
+      "position": {
+        "x": 76.34572406035875,
+        "z": 54.9375010017304
+      },
+      "placed": true,
+      "heading": 348.56834556830665,
+      "pitch": -2.7753798864608528,
+      "width": 4000,
+      "height": 2256,
+      "downloadBytes": 2102107,
+      "files": {
+        "thumbnail": "media/75e12796-b2a9-4b56-905b-13441c6c883e/thumbnail.webp",
+        "preview": "media/75e12796-b2a9-4b56-905b-13441c6c883e/preview.webp",
+        "display": "media/75e12796-b2a9-4b56-905b-13441c6c883e/display.webp",
+        "download": "media/75e12796-b2a9-4b56-905b-13441c6c883e/download.jpg",
+        "depth": "media/75e12796-b2a9-4b56-905b-13441c6c883e/depth.webp"
+      },
+      "depthUpdatedAt": "e38f89d9-56a8-4daa-adc0-4be7af44bc71",
+      "locationId": "way/855459420",
+      "buildingId": "way/855459420",
+      "view": {
+        "focalLength35Mm": 14
       }
     }
   ],
