@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Download, LoaderCircle, Trash2 } from 'lucide-react';
 
-type CacheState = { configured: boolean; connected: boolean; cached: boolean; busy: boolean; operation?: string; message?: string; storage?: 'nas' };
+export type CacheState = { bytes?: number; limit?: number; warming?: boolean; displays?: string[]; configured: boolean; connected: boolean; cached: boolean; busy: boolean; operation?: string; message?: string; storage?: 'nas' };
 const token = document.querySelector<HTMLMetaElement>('meta[name="local-editor-token"]')?.content;
 
-export default function LocalPhotoCache({ disabled = false, onBusyChange }: { disabled?: boolean; onBusyChange?: (message: string) => void }) {
+export default function LocalPhotoCache({ disabled = false, onBusyChange, onStatus }: { onStatus?: (value: CacheState) => void; disabled?: boolean; onBusyChange?: (message: string) => void }) {
   const [state, setState] = useState<CacheState | null>(null);
   const [pending, setPending] = useState('');
   const [error, setError] = useState('');
@@ -12,16 +12,16 @@ export default function LocalPhotoCache({ disabled = false, onBusyChange }: { di
     if (!token) return;
     try {
       const response = await fetch('/__local/cache/status', { cache: 'no-store' });
-      if (response.ok) setState(await response.json());
+      if (response.ok) { const value = await response.json(); setState(value); onStatus?.(value); }
     } catch { /* Keep the last state while the local service restarts. */ }
-  }, []);
+  }, [onStatus]);
   useEffect(() => {
     if (!token) return;
     void refresh();
-    const timer = window.setInterval(() => { if (!document.hidden) void refresh(); }, pending || state?.busy ? 2000 : 10000);
+    const timer = window.setInterval(() => { if (!document.hidden) void refresh(); }, pending || state?.busy || state?.storage === 'nas' ? 2500 : 10000);
     window.addEventListener('focus', refresh);
     return () => { window.clearInterval(timer); window.removeEventListener('focus', refresh); };
-  }, [refresh, pending, state?.busy]);
+  }, [refresh, pending, state?.busy, state?.storage]);
   const busy = pending || (state?.busy ? state.message || '正在同步照片' : '');
   useEffect(() => { onBusyChange?.(busy); }, [busy, onBusyChange]);
   const run = async (action: 'download' | 'clear') => {
@@ -43,6 +43,10 @@ export default function LocalPhotoCache({ disabled = false, onBusyChange }: { di
     finally { setPending(''); await refresh(); }
   };
   if (!token || !state?.configured) return null;
+  if (state.storage === 'nas' && state.limit) return <div className="local-photo-cache automatic-cache" aria-label="本地照片缓存">
+    <span className="local-photo-cache-status" role="status">{state.connected ? state.warming ? '正在缓存照片' : 'NAS 已连接' : '离线编辑 · 未缓存照片仅显示缩略图'}</span>
+    <span className="local-photo-cache-status" title="自动清理最久未使用的照片，待同步的修改单独保留">缓存 {((state.bytes || 0) / 1e9).toFixed(2)} / 2 GB</span>
+  </div>;
   return <div className="local-photo-cache" aria-label="本地照片缓存">
     <div className="local-photo-cache-actions">
       {state.connected && <button className="button secondary" disabled={disabled || !!busy} onClick={() => void run('download')} title={state.storage === 'nas' ? '主动下载一份本地副本；以后保存修改时一起更新' : undefined}><Download size={15} />{state.cached ? '更新本地副本' : '下载照片'}</button>}

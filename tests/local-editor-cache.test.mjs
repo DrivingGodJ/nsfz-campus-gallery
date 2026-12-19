@@ -52,7 +52,7 @@ async function fixture(t, { primary = false } = {}) {
       req.on('error', reject); req.end(body);
     });
   }
-  return { root, gallery, server, port: address.port, plugin, token, request, disconnect: () => { connected = false; } };
+  return { root, gallery, server, port: address.port, plugin, token, request, disconnect: () => { connected = false; }, reconnect: () => { connected = true; } };
 }
 
 test('local editor and preview receive a session token; cache status is local and CSRF protected', async t => {
@@ -82,21 +82,35 @@ test('missing public previews stream through localhost; private sources and fore
   assert.equal(requested.length, 1);
 });
 
-test('NAS editor reads photographs directly and saves annotations on NAS without a local photo cache', async t => {
-  const { root, gallery, token, request, disconnect } = await fixture(t, { primary: true });
+test('NAS photos use a bounded cache and offline edits reach the archive only on explicit sync', async t => {
+  const { root, gallery, token, request, disconnect, reconnect } = await fixture(t, { primary: true });
+  const headers = { 'x-local-editor-token': token };
+  const get = async () => JSON.parse((await request('/__local/state', { headers })).body);
+  const send = (route, method, data) => request('/__local/' + route, { method, headers, body: JSON.stringify(data) });
   const image = await request('/media/' + id + '/thumbnail.webp');
   assert.equal(image.status, 200); assert.equal(image.body, 'NAS bytes'); assert.equal(image.headers['cache-control'], 'no-store');
-  const state = JSON.parse((await request('/__local/state', { headers: { 'x-local-editor-token': token } })).body);
+  const state = await get();
   assert.equal(state.storage, 'nas');
-  const result = await request('/__local/photo/' + id, { method: 'PUT', headers: { 'x-local-editor-token': token, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ revision: state.site.revision, photo: { ...state.site.photos[0], title: 'Saved straight to NAS' } }) });
-  assert.equal(result.status, 200, result.body);
-  assert.equal(JSON.parse(await fs.readFile(path.join(gallery, 'public/data/site.json'))).photos[0].title, 'Saved straight to NAS');
-  assert.equal(JSON.parse(await fs.readFile(path.join(root, 'public/data/site.json'))).photos[0].title, 'Saved straight to NAS');
-  await assert.rejects(fs.access(path.join(root, 'public/media')), { code: 'ENOENT' });
   disconnect();
-  const rejected = await request('/__local/photo/' + id, { method: 'PUT', headers: { 'x-local-editor-token': token }, body: '{}' });
-  assert.equal(rejected.status, 409); assert.match(rejected.body, /NAS 未连接/);
+  assert.equal(JSON.parse((await request('/__local/cache/status')).body).connected, false);
+  const fallback = await request('/media/' + id + '/display.webp');
+  assert.equal(fallback.body, 'NAS bytes'); assert.equal(fallback.headers['x-photo-quality'], 'thumbnail');
+  for (const file of ['depth.webp','download.jpg']) assert.equal((await request('/media/' + id + '/' + file)).status, 404);
+  const result = await send('changes', 'PUT', { revision: 0, sequence: 0, photos: [{ ...state.site.photos[0], title: 'Offline edit' }] });
+  assert.equal(result.status, 200, result.body);
+  assert.equal((await get()).site.photos[0].title, 'Offline edit');
+  assert.equal((await send('sync', 'POST', { revision: 0, sequence: 1 })).status, 409);
+  assert.equal((await send('release/start', 'POST', {})).status, 409);
+  reconnect();
+  assert.equal((await send('release/start', 'POST', {})).status, 409);
+  const file = path.join(gallery, 'public/data/site.json');
+  assert.equal(JSON.parse(await fs.readFile(file)).photos[0].title, 'NAS photo');
+  const synced = await send('sync', 'POST', { revision: 0, sequence: 1 });
+  assert.equal(synced.status, 200, synced.body);
+  assert.equal(JSON.parse(await fs.readFile(file)).photos[0].title, 'Offline edit');
+  assert.equal(JSON.parse(await fs.readFile(path.join(root, 'public/data/site.json'))).photos[0].title, 'Offline edit');
+  assert.deepEqual((await get()).pending, []);
+  assert.equal((await send('cache/download','POST',{})).status,409);
 });
 
 test('a write still receiving its upload body prevents preview-window cleanup and publication', async t => {

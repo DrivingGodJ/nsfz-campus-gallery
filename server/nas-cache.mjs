@@ -137,9 +137,9 @@ export function createNASCacheService(root, { archiveRoot, configFile = process.
   }
   async function primaryRoot() { return (await mode())?.version === 1 ? (await location())?.gallery : null; }
 
-  // NAS owns photos and annotations. Only small metadata is mirrored for Git;
-  // photo bytes are copied to this machine solely after an explicit download.
-  async function mirror() {
+  // The offline editor mirrors metadata for Git and manages its own bounded
+  // photo cache. Older clients can still maintain a verified full download.
+  async function mirror({ metadataOnly = false } = {}) {
     return lock('mirror', async () => {
       const target = await requireConnected(), settings = await mode();
       if (settings?.version !== 1) return;
@@ -151,7 +151,7 @@ export function createNASCacheService(root, { archiveRoot, configFile = process.
       const previous = new Map((await photoState(root)).map(photo => [photo.id, photo]));
       const current = await photoState(target.gallery);
       const next = new Map(current.map(photo => [photo.id, photo]));
-      if (settings.downloaded) {
+      if (settings.downloaded && !metadataOnly) {
         const ids = new Set([...previous.keys(), ...current.map(photo => photo.id)]);
         for (const id of ids) {
           const before = previous.get(id), after = next.get(id);
